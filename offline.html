@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Нет соединения — Burgers Hub</title>
+<meta name="description" content="Офлайн-режим Burgers Hub: страница недоступна без интернета.">
+<meta name="theme-color" content="#ffd400">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Нет соединения — Burgers Hub">
+<meta property="og:description" content="Офлайн-режим Burgers Hub: страница недоступна без интернета.">
+<meta property="og:image" content="img/hero_tray.jpg">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Burgers Hub">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="logo" href="index.html" aria-label="Burgers Hub — на главную"><img src="img/logo-badge.png" alt="Burgers Hub"></a>
+    <nav class="nav" id="nav" aria-label="Основная навигация"><a href="menu.html">Меню</a><a href="delivery.html">Доставка</a><a href="index.html#about">О нас</a><a href="index.html#reviews">Отзывы</a><a href="contacts.html">Контакты</a></nav>
+    <div class="hdr__actions">
+      <a class="tel" href="tel:+79856800100">+7 985 680-01-00</a>
+      <button class="cart-btn" type="button" data-cart-toggle>Корзина <span data-cart-count>0</span></button>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="page-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span class="sep">/</span><span>Офлайн</span></nav>
+      <h1>Нет соединения</h1>
+      <p>Похоже, интернет пропал. Уже открытые страницы, меню и корзина работают офлайн — попробуйте открыть их из кэша.</p>
+    </div>
+  </section>
+
+  <section class="section section--paper">
+    <div class="wrap">
+      <div class="panel-card" style="max-width:680px">
+        <h2>Что можно сделать</h2>
+        <p style="margin:0 0 16px;line-height:1.55">Проверьте соединение и обновите страницу — приложение подтянет свежие данные. Или откройте сохранённые разделы:</p>
+        <div class="checkout-actions">
+          <a class="btn btn--dark" href="index.html">На главную</a>
+          <a class="btn" href="menu.html">Меню</a>
+          <a class="btn" href="checkout.html">Корзина</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html" aria-label="Burgers Hub"><img src="img/logo-on-dark.png" alt="Burgers Hub"></a>
+        <p style="margin-top:14px">Бургеры из мраморной говядины Black Angus, соусы собственного приготовления и честные порции в центре Москвы.</p>
+      </div>
+      <div>
+        <h4>Меню</h4>
+        <ul>
+          <li><a href="menu.html">Все блюда</a></li>
+          <li><a href="menu.html#burgers">Бургеры</a></li>
+          <li><a href="menu.html#snack">Снек</a></li>
+          <li><a href="menu.html#anti">Антибургер</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Покупателям</h4>
+        <ul>
+          <li><a href="delivery.html">Доставка и оплата</a></li>
+          <li><a href="checkout.html">Оформление заказа</a></li>
+          <li><a href="index.html#reviews">Отзывы</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li><button class="footer-linkbtn" type="button" data-install-open>Установить приложение</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="tel:+79856800100">+7 985 680-01-00</a></li>
+          <li>Староваганьковский пер., 19с3</li>
+          <li>Ежедневно 12:00–00:00</li>
+          <li><a href="https://instagram.com/burgers_hub/" target="_blank" rel="noopener">Instagram @burgers_hub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Burgers Hub · Староваганьковский пер., 19с3</span>
+      <span>Прототип сайта · цены и фото — с Яндекс Карт</span>
+    </div>
+  </div>
+</footer>
+<div class="install-banner" data-install-banner hidden>
+  <img src="img/pwa/icon-192.png" alt="" width="44" height="44">
+  <div class="install-banner__text"><b>Burgers Hub</b><span>Поставьте приложение — меню и корзина всегда под рукой</span></div>
+  <button class="btn btn--sm btn--dark" type="button" data-install-action>Установить</button>
+  <button class="install-banner__close" type="button" data-install-close aria-label="Скрыть">×</button>
+</div>
+<div class="install-modal" data-install-modal hidden>
+  <div class="install-modal__backdrop" data-install-close-modal></div>
+  <div class="install-modal__box" role="dialog" aria-modal="true" aria-labelledby="install-title">
+    <button class="cart-close install-modal__close" type="button" data-install-close-modal aria-label="Закрыть">×</button>
+    <span class="tag">Приложение</span>
+    <h3 id="install-title">Burgers Hub на телефоне</h3>
+    <p class="install-modal__lead">Тот же сайт, но как приложение: иконка на домашнем экране, запуск без адресной строки и меню, которое работает офлайн.</p>
+    <div class="install-steps" data-install-steps-android hidden>
+      <b>Android · Chrome</b>
+      <ol>
+        <li>Нажмите «Установить» в баннере или меню браузера ⋮.</li>
+        <li>Выберите «Установить приложение» (или «Добавить на главный экран»).</li>
+        <li>Подтвердите — иконка Burgers Hub появится на экране.</li>
+      </ol>
+    </div>
+    <div class="install-steps" data-install-steps-ios hidden>
+      <b>iPhone · Safari</b>
+      <ol>
+        <li>Нажмите «Поделиться» <span class="share-ico" aria-hidden="true">↑</span> внизу экрана.</li>
+        <li>Пролистайте и выберите «На экран «Домой»».</li>
+        <li>Нажмите «Добавить» — иконка Burgers Hub появится на экране.</li>
+      </ol>
+    </div>
+    <button class="btn btn--dark btn--block" type="button" data-install-close-modal>Понятно</button>
+  </div>
+</div>
+<div class="update-bar" data-update-bar hidden><span>Доступна новая версия приложения</span><button class="btn btn--sm btn--dark" type="button" data-update-reload>Обновить</button></div>
+<div class="cart-overlay" data-cart-overlay></div>
+<aside class="cart-panel" data-cart-panel aria-label="Корзина">
+  <div class="cart-panel__head">
+    <h3>Корзина</h3>
+    <button class="cart-close" type="button" data-cart-close aria-label="Закрыть">×</button>
+  </div>
+  <div class="cart-items" data-cart-items></div>
+  <div class="cart-panel__foot">
+    <div class="cart-total">Итого <b data-cart-total>0 ₽</b></div>
+    <a class="btn btn--amber" href="checkout.html" data-cart-checkout>Оформить заказ</a>
+  </div>
+</aside>
+<script src="js/app.js"></script>
+</body>
+</html>
